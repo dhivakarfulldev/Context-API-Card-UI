@@ -65,28 +65,31 @@ Button
 
 ## ✨ Features
 
-   ⚛️ Built with React.js
-   🧠 Uses React Context API
-   🚫 Avoids Prop Drilling
-   🃏 Reusable Card Component
-   🔘 Reusable Button Component
-   🔢 Counter functionality
+   - ⚛️ Built with React.js
+   - 🧠 Uses React Context API
+   - 🚫 Avoids Prop Drilling
+   - 🃏 Reusable Card Component- 
+   - 🔘 Reusable Button Component
+   - 🔢 Counter functionality
    ➕ Count increases by 1 on every button click
-   🔄 Shares state using Context API
-   📦 Simple and beginner-friendly project
-   🎯 Focused on understanding React Context API      
+   - 🔄 Shares state using Context API
+   - 📦 Simple and beginner-friendly project
+   - 🎯 Focused on understanding React Context API      
 
 
 ## 🛠️ Technologies Used
-     React.js
-     JavaScript
-     React Context API
-     HTML5
-     CSS3
-     Vite
-     Git
-     GitHub    
+     - React.js
+     - JavaScript
+     - React Context API
+     - HTML5
+     - CSS3
+     - Vite
+     - Git
+     - GitHub    
 
-## 🔗 LinkedIn
 
-     [Dhivakar R](https://www.linkedin.com/in/dhivakar--r/)     
+## 🤝 Connect With Me
+
+- 💼 **LinkedIn:** [Dhivakar R](https://www.linkedin.com/in/dhivakar--r/)
+
+       
