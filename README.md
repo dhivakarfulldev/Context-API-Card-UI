@@ -1,16 +1,92 @@
-# React + Vite
+# 🃏 Card UI - React Context API
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple **Card UI project built using React.js** to demonstrate how the **Context API** can be used to avoid **Prop Drilling**.
 
-Currently, two official plugins are available:
+The main motto of this repository is:
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+> **"Avoid Prop Drilling by using React Context API."**
 
-## React Compiler
+This project contains two main components:
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- 🃏 **Card Component**
+- 🔘 **Button Component**
 
-## Expanding the ESLint configuration
+Instead of passing props from the `Card` component to the `Button` component, this project uses **React Context API** to share data directly with the component that needs it.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+
+## 📌 Repository
+
+This repository demonstrates a simple and practical use case of the **React Context API**.
+
+Imagine that the `Button` component needs some data from the parent component.
+
+Normally, we might pass the data like this:
+
+```text
+App
+ ↓
+Card
+ ↓
+Button
+```
+## without Context API
+``` text
+App
+ │
+ │ Props
+ ↓
+Card
+ │
+ │ Props
+ ↓
+Button
+```
+
+## with Context API
+
+``` text
+
+        Context Provider
+               │
+               ↓
+              App
+               │
+               ↓
+             Card
+               │
+               ↓
+            Button
+               │
+               ↓
+        Gets Context Data
+
+ ```
+
+## ✨ Features
+
+   ⚛️ Built with React.js
+   🧠 Uses React Context API
+   🚫 Avoids Prop Drilling
+   🃏 Reusable Card Component
+   🔘 Reusable Button Component
+   🔢 Counter functionality
+   ➕ Count increases by 1 on every button click
+   🔄 Shares state using Context API
+   📦 Simple and beginner-friendly project
+   🎯 Focused on understanding React Context API      
+
+
+## 🛠️ Technologies Used
+     React.js
+     JavaScript
+     React Context API
+     HTML5
+     CSS3
+     Vite
+     Git
+     GitHub    
+
+## 🔗 LinkedIn
+
+     [Dhivakar R](https://www.linkedin.com/in/dhivakar--r/)     
