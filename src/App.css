@@ -1,0 +1,76 @@
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap');
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Open Sans", sans-serif;
+
+}
+body{
+  margin: 20px;
+}
+.state-content{
+  text-align: center;
+  margin: 15px;
+}
+.container{
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 25px;
+  padding: 10px;
+}
+.card{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-evenly;
+  width: 300px;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+  gap: 15px;
+  transition: transform 0.3s ease;
+}
+
+.card-content{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+.name{
+  font-size: 1.5rem;
+}
+
+.btn-content{
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  width: 100%;
+}
+.btn{
+  padding: 8px 16px;
+  background-color: dodgerblue;
+  color: white;
+  font-weight: 500;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.btn:hover{
+  background-color: hsl(210, 100%, 40%);
+}
+
+.card:hover{
+  transform: translateY(-5px);
+}
+
+@media (max-width:724px){
+  .card{
+    width: 100%;
+  }
+}
